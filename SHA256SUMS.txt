@@ -1,1 +1,2 @@
+53d8be9b7a22fe9fd90a430b2a7a203b32e6ffbea754457d95d9a546bd17a105  LinkVault-Portable-1.0.0-win-x64.zip
 a59ec18fc2912c2810b719c04a7beee34d3d9d5bc6d160a9ab4adb7020394658  LinkVault-Portable-11-win-x64.zip
